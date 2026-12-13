@@ -36,9 +36,11 @@ Exploring how model selection, routing and infrastructure decisions can reduce i
 
 ### 🌱 Carbon Aware Inference Routing
 
-Exploring how LLM requests can be routed using task complexity, model capability, latency requirements and carbon intensity.
+Routing LLM requests using task complexity, model capability, latency requirements and carbon intensity.
 
-CAIR combines model routing, carbon signals and audit evidence to examine whether inference can become more efficient without treating every request the same way.
+CAIR combines model routing, carbon signals and audit evidence to test whether inference can become more efficient without treating every request the same way.
+
+📄 **Published in IEEE Xplore:** [Carbon Aware Inference Routing for Large Language Models](https://ieeexplore.ieee.org/document/11779716)
 
 **Repository:** `sa1-carbon-inference-router`
 
@@ -68,11 +70,13 @@ A verified longitudinal dataset supporting Women's Safety AI research, including
 
 ## Research
 
-### CAIR
+### CAIR · Published
 
 **Carbon Aware Inference Routing for Large Language Models**
 
 Research into carbon aware model routing, inference efficiency and auditable sustainability signals.
+
+📄 [Read on IEEE Xplore](https://ieeexplore.ieee.org/document/11779716)
 
 ### ZIDR
 
